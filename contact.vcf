@@ -2,8 +2,9 @@ BEGIN:VCARD
 VERSION:3.0
 N:Nasef;Mohamed Aly;;;
 FN:Mohamed Aly Nasef
-TITLE:PhD Candidate | Marine Technical Office Engineer
-EMAIL;TYPE=INTERNET,WORK:Nasefm.aly@alexu.edu.eg
+TITLE:PhD Student | Marine Technical Office Engineer
+EMAIL;TYPE=INTERNET,WORK:M.Nasef8103@student.aast.edu
+NOTE:Former academic email (Alexandria University): Nasefm.aly@alexu.edu.eg
 EMAIL;TYPE=INTERNET,HOME:Eng.m.nasef2017@gmail.com
 URL:https://nasef2017.github.io/
 END:VCARD
